@@ -1,0 +1,27 @@
+body {
+            font-family: 'Amiri', serif;
+            background-color: #050505;
+            color: #d4af37; /* اللون الذهبي */
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('main.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .gold-border {
+            border: 1px solid #d4af37;
+        }
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+        }
+        /* تأثير الزخرفة على الجوانب */
+        .ornament-left {
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 50px;
+            background: rgba(212, 175, 55, 0.05);
+            border-right: 1px solid rgba(212, 175, 55, 0.2);
+        }
